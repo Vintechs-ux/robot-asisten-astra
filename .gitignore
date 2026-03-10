@@ -1,0 +1,5 @@
+node_modules/
+.env
+backend (copy 1)/
+*.pem
+*.log
